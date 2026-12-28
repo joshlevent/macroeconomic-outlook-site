@@ -6,7 +6,7 @@ function vintageOrder(order=STAGE_ORDER){const rank=s=>s&&Number.isInteger(order
 // A decision announcement in a series that also has other vintages (a policy rate dated by the day each level took effect) is
 // never a row: it stays in the Revisions table, so the line keeps its effective-date steps.
 function periodHistories(vintages,seriesId,keep,order){const own=(vintages||[]).filter(r=>r.series_id===seriesId),levels=own.some(r=>r.stage!=='decision'),by=new Map();for(const r of own)if(!(levels&&r.stage==='decision')&&keep(r)){if(!by.has(r.period))by.set(r.period,[]);by.get(r.period).push(r)}const cmp=vintageOrder(order);return [...by.keys()].sort().map(p=>by.get(p).sort(cmp))}
-const viewRow=(h,r)=>({period:r.period,period_label:r.period_label??h.findLast(x=>x.period_label)?.period_label,value:typeof r.value==='number'?r.value:null,published_on:r.published_on,stage:r.stage??null});
+const viewRow=(h,r)=>({period:r.period,period_label:r.period_label??h.findLast(x=>x.period_label)?.period_label,value:typeof r.value==='number'?r.value:null,published_on:r.published_on,release_id:r.release_id,stage:r.stage??null});
 // The rows of a series as they stood on `date` (YYYY-MM-DD): each period's newest vintage published on or before it. A period
 // first published after the date is absent; a vintage without a value (a withdrawal) leaves the period empty; a period that
 // later rolled out of a collected table's window stays, as it stood. Each row also carries the revision tick as of that date,
