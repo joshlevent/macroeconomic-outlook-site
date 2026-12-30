@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "snapshot_id": "2026-09-10-annual-v2+2026-09-11-hicp-v1+2026-09-11-au-v1+20261217T122335Z+20261224T065348Z+20261224T065350Z+20261218T042903Z+20261229T042811Z+20261229T040010Z+2026-09-11-history-v1",
-  "built_at": "2026-12-29T04:28:11.929176+00:00",
+  "snapshot_id": "2026-09-10-annual-v2+2026-09-11-hicp-v1+2026-09-11-au-v1+20261217T122335Z+20261224T065348Z+20261224T065350Z+20261218T042903Z+20261230T043142Z+20261230T040010Z+2026-09-11-history-v1",
+  "built_at": "2026-12-30T04:31:42.173244+00:00",
   "files": [
     {
       "name": ".nojekyll",
@@ -26,887 +26,887 @@
     {
       "name": "data/aggregates/AGRI_EXPORTERS.json",
       "bytes": 32979,
-      "sha256": "69fdcd8ddea21c7fdb24a6f78d05c6203ac5b976076715a78cb9f1894ad8f5a7"
+      "sha256": "c428855c8ad763a80b86425528530a4ec8ad5a0aeffd95a847dbb9f629cdc56d"
     },
     {
       "name": "data/aggregates/ASIA_ELECTRONICS.json",
       "bytes": 396,
-      "sha256": "12b288dd3f4dead5b9a53439a7b58aed2b7e9e9c9005eef26f2870faf28cdce2"
+      "sha256": "7cefaa1ba99b6c9baa5902e7d46678b1f7238a271b98adf46b3977dd5db8cb8b"
     },
     {
       "name": "data/aggregates/AU.json",
       "bytes": 382,
-      "sha256": "8e08c5691593d57e3b24426980f9899ee514666e49b8b6a5a0201428133df0a5"
+      "sha256": "a937f00771945caf96ff43db2db9a75f1fa478e049333bb929fd9e0eca74b63c"
     },
     {
       "name": "data/aggregates/EA.json",
       "bytes": 142953,
-      "sha256": "cfee4edcf12276bcb453dce96bfff4c64ed71a7e833d4d55ad19c945d2be87f0"
+      "sha256": "b70f752f929635809c23cafbab33a7b055aa462af0fce48f5813cb03fcc0f249"
     },
     {
       "name": "data/aggregates/EEA.json",
       "bytes": 42762,
-      "sha256": "9a4d4196f8f5f98d34df61fb45f67af78000f252037f0d0bab5dc002d0819c8f"
+      "sha256": "4364c58b3de7a00098782a2a85a64d2778986640cdb9dd99ea15c1f3714330cf"
     },
     {
       "name": "data/aggregates/EFTA.json",
       "bytes": 26889,
-      "sha256": "65fdd7fe48a5bbe5284453f1ba3d497d8d84f21aa3f34203dc1a02d848a9b475"
+      "sha256": "19571240008e3edfa3ce49899ab885af7ef57ed0ec2050e9081c1cfa07a4cbc1"
     },
     {
       "name": "data/aggregates/EM_MANUFACTURING.json",
       "bytes": 34540,
-      "sha256": "48153671dff44a8286eea337ee61c4c1c04ab27e8a79e4c0d245638eab4ad206"
+      "sha256": "4e0223fd573f0685377f7e481c0daa7424791b15629bc83412d89c1bca7f638a"
     },
     {
       "name": "data/aggregates/ENERGY_EXPORTERS.json",
       "bytes": 36701,
-      "sha256": "1a936bbbc29929b6bce01997d07cda87d80d3243ea2a27558c70b733b427f9b7"
+      "sha256": "52dc2a854599df18a39a399932dafa7f0b59ba7ab3115a05453f1329f4841e95"
     },
     {
       "name": "data/aggregates/EU.json",
       "bytes": 197651,
-      "sha256": "ac12f39416489f579a09c6bf3e4e3f1b2914ce4c7bdb58ce8e3bee1a0fd7629e"
+      "sha256": "cdcf7c5d897c5cb9331b3f14a84d061ce422750abca5d074799150bc63cae5e8"
     },
     {
       "name": "data/aggregates/EUROPE_EAST_WATCHED.json",
       "bytes": 40737,
-      "sha256": "926a929405be74f838bb6456a6a3358ea4393e155ad66b2f11b14e3c8fc952a1"
+      "sha256": "95ae7144db3157f482251ad25d13d71f47ed5f6a2b3002cb3af1aad86409740c"
     },
     {
       "name": "data/aggregates/EUROPE_NORTH_WATCHED.json",
       "bytes": 54026,
-      "sha256": "bf7fa089a4fb289de6fa9d000ee1ad8a381018ba0de6cde150430fc101a3bb85"
+      "sha256": "7e836b5b6e98d23a552f7ef2f71bfa3bc9bd47ae866db660d0bb23918970affd"
     },
     {
       "name": "data/aggregates/EUROPE_SOUTH_WATCHED.json",
       "bytes": 59610,
-      "sha256": "da33959eb1015de8c641d0bed867634615b7bf9bf50698abee78fdd4ee548103"
+      "sha256": "0c203da92205a4070fed997561d53f6fe058c26917bbe2d4fec457eca8c7d9a9"
     },
     {
       "name": "data/aggregates/EUROPE_WATCHED.json",
       "bytes": 29355,
-      "sha256": "751911a1158ed64e10bdcf08e2567b36a52b458cefb9df1b1947c1157f4b09b6"
+      "sha256": "c1a158455d66583938d6339bf37425a0ce0c53d6d61ad5958f42a80dff13204a"
     },
     {
       "name": "data/aggregates/EUROPE_WEST_WATCHED.json",
       "bytes": 26771,
-      "sha256": "ee93a4f84c8a5628b6dfea1250882e0ac111041d9e1b1418aaf2e0cd7ba45f15"
+      "sha256": "ab0d01d6562907247fd598f90bb89479962df833758f95639b012c072854e05b"
     },
     {
       "name": "data/aggregates/EU_NON_EA.json",
       "bytes": 66454,
-      "sha256": "67d95cbf43e8f4c1d6e1d1e96950ec5e85125b3ec5600673e9e7239998577939"
+      "sha256": "ac720038b6ab47603ae6207af69dc3131fd8daa6104207304b90967776e10a9b"
     },
     {
       "name": "data/aggregates/G20_COUNTRIES.json",
       "bytes": 51362,
-      "sha256": "f247e012a4cfdf61c0132b8988d1cbd1f5a7b61d3653b9f0d47f409aaac932f0"
+      "sha256": "e59ed0f45f7865f421b85dac8158d6539ceb46908ac5ca3da59a49de2d375371"
     },
     {
       "name": "data/aggregates/G7_COUNTRIES.json",
       "bytes": 47500,
-      "sha256": "315cf8d89f3068a682c4e885df07b34b30b785bb29dad9aa9f219a71716e1a91"
+      "sha256": "1716bb3b226d0dda70e6e4d433be18a4243fb8919affe56a9b27c69c78b95035"
     },
     {
       "name": "data/aggregates/GULF_ENERGY.json",
       "bytes": 24886,
-      "sha256": "7abed012e39aae10cc517246c747d6f1dafe7714e291e14ae5ace5cb23678b27"
+      "sha256": "b9e7808bc359171cad269927b5f3ba70bf784669e5aac48529b3d6b96dd3eb06"
     },
     {
       "name": "data/aggregates/METALS_MINERALS.json",
       "bytes": 33301,
-      "sha256": "41f026221fd213d5a4c81568dac31d2ba8a1eb406234ff20d13aa49be0aa4cc6"
+      "sha256": "83544fd9303dec3ec510fc0fe334bd0c5804ea603eb003321eabadc0e6e6bb56"
     },
     {
       "name": "data/aggregates/OECD.json",
       "bytes": 131158,
-      "sha256": "d1bf311809a6fa7e6c7f791e59b4e656bc111e41437538253c8627abe2c445a4"
+      "sha256": "d4425876b33875a8f98958eb9fc3d07cb7fe803438fedec8c389f6cc328ae064"
     },
     {
       "name": "data/aggregates/OECD_AMERICAS.json",
-      "bytes": 35247,
-      "sha256": "d7b7bb7bd4347159af1e4ad7361f00ba5cf0ea7f47b91dde99a50a3e830e2484"
+      "bytes": 35154,
+      "sha256": "0741c47be005af6e65860cdcf3eecf6e948abd5dc1f7497f44a2d4b0f93b7929"
     },
     {
       "name": "data/aggregates/OECD_ASIA_OCEANIA.json",
       "bytes": 31804,
-      "sha256": "d2c033e44395986f0d8efac9b213136212bc364e045fbf2cf71be02299fd4262"
+      "sha256": "7f80b3ae28cda91273a96eb7477603aa51d89f461e1abfaea9bc40217b67cd8e"
     },
     {
       "name": "data/aggregates/OECD_EU.json",
       "bytes": 80906,
-      "sha256": "986093bf35e62c5d5f6592f5f8e5a2bd4cae1d0ce3b2480db9df56a40577ff96"
+      "sha256": "00c395280647dda727b87f41997a06948e146f1457d4b769a1f0b271ba2260be"
     },
     {
       "name": "data/aggregates/OECD_EUROPE.json",
       "bytes": 78254,
-      "sha256": "1135d9576bf88a2dd757d180d2079f3614143ffcc4e07b8a8a1fbe075afc8e3e"
+      "sha256": "6ecae2e4a9c3f91a256f15c4958021515402d9340fa9fe01519476c4e89fabfb"
     },
     {
       "name": "data/aggregates/TRADE_HUBS.json",
       "bytes": 26381,
-      "sha256": "a6c81ba1c0ffca162f4c1c2da8d05845ab1b768f05ac401e72759075361ed1ca"
+      "sha256": "f95e3082394bd1743ed5e00699a9f53f6d874cb7920bc32adeca4a0b94d341b4"
     },
     {
       "name": "data/core.json",
-      "bytes": 4457074,
-      "sha256": "4a333fad7d31546dead1440a42538a48684615305f31d6b122e3c8b83395211f"
+      "bytes": 4478344,
+      "sha256": "f7d6f4fb1e094ae78fe790304e4f1218cbc35b636cdb7e0d2be734553ddeefd8"
     },
     {
       "name": "data/economies/ARE.json",
-      "bytes": 11049,
-      "sha256": "ada15946159db7ebf67d34724add7e9506b5a9ac037da2f52c6f89f50d437517"
+      "bytes": 11085,
+      "sha256": "96f82e01128d6e79db0a85db933a393bebfd6d4882eb758d7842c6d970f0510c"
     },
     {
       "name": "data/economies/ARG.json",
       "bytes": 15900,
-      "sha256": "06409146eedcb169a57e4da74f36db60e4a354e4738f7caa97547b472c25b5cd"
+      "sha256": "77002c7cfc701324123ca4c07974e7b96c36fb4e365fd2d9b6b7437f2458be9e"
     },
     {
       "name": "data/economies/AUS.json",
       "bytes": 17417,
-      "sha256": "0e77653bba5addec56e413eca86b5506805599d9c888c8f7a11da0588e3b398a"
+      "sha256": "bbf3028aaed4b58af66ba7718db6681d607c269dad616d3d6cd99d96ee6c12c0"
     },
     {
       "name": "data/economies/AUT.json",
       "bytes": 56081,
-      "sha256": "a6a72f7305e4220df68579d64bc15f546dd55942df25978b72f09468d3954817"
+      "sha256": "dc95285f6c0ee68f6e0b46c112be309dd6232760c9ee10d35b7872b8828fabb7"
     },
     {
       "name": "data/economies/BEL.json",
       "bytes": 49726,
-      "sha256": "c02686119ca8f9dd182afa4fb076bac46a948f11b30f57797f33faf9d6a21082"
+      "sha256": "02d1b0fe5613dd9ceeff9cfa162f95f3d8b4e32908e5195dbcc7fa6c704088c0"
     },
     {
       "name": "data/economies/BGR.json",
       "bytes": 52911,
-      "sha256": "d98127457c7195c224fb8f901b10759516768285145d7ca92130d8c1b4618159"
+      "sha256": "80011e5748a82d2a0f884df0b855c8b4991af695ee84630392c29b2f4dc3bc76"
     },
     {
       "name": "data/economies/BRA.json",
-      "bytes": 22508,
-      "sha256": "c4acbbae8b99cd6f1ca25836bdb544e25701415b938a7bcee3f3403bb6b59ebe"
+      "bytes": 22541,
+      "sha256": "9f66837a3694e826e719655a012590888e61e133a3ed88b3ef0b2a67c0990e47"
     },
     {
       "name": "data/economies/CAN.json",
       "bytes": 26221,
-      "sha256": "6bd4b3fe97ee6187bbab51695b8246bd778ae84c15371621fff4cfa59d50963a"
+      "sha256": "b506586f79b4228b3fb727989cce871cc4cc90d3894fd9ba6db2d647bf941617"
     },
     {
       "name": "data/economies/CHE.json",
       "bytes": 55579,
-      "sha256": "c687eb66c726b8fa431681997b3f779afe05d40c3f1ad4e8c00ce8016884568e"
+      "sha256": "d34feed89910f0574dad0b16ad71a8eb9878067c7d9dd28ce9d7eaec08ca6ab7"
     },
     {
       "name": "data/economies/CHL.json",
       "bytes": 21323,
-      "sha256": "da7380cdc6bdd88b0940d45242b1e946a497d35aa4950f84e9af31198d910350"
+      "sha256": "5c30d946d4739114e3f928e885d6d979fa0b280918c34b04f86bb6582959d58f"
     },
     {
       "name": "data/economies/CHN.json",
       "bytes": 20986,
-      "sha256": "797229aeaa1abce0583c17daf2bea681673addeb9a17ea65526bfdbd13828713"
+      "sha256": "03056b81005e5e0c83fa21422a93271322f36c323fa8f81be93e6cc9b459af2e"
     },
     {
       "name": "data/economies/COD.json",
       "bytes": 12484,
-      "sha256": "5e4ac69efa8f1daa75b1a96f36dc130b04094b63138ab8acb76c9669ec6910db"
+      "sha256": "ab0da23a84df3782174faf75fb952c037c7682d0ef3ea4b831ff054ba2e86e3e"
     },
     {
       "name": "data/economies/COL.json",
       "bytes": 17953,
-      "sha256": "7dbe49ea23d405c0800d0df1b15bc1a6d6d39183d69338b35c293b19cae5b08e"
+      "sha256": "809bbab716a2660de5debb12aeec81ca0896d07d88e86c3498e5413fdde5d762"
     },
     {
       "name": "data/economies/CRI.json",
       "bytes": 18755,
-      "sha256": "668e435cd7996b49ba10fe3c13e1d9fca357030de7b316c9ff0608a057f75518"
+      "sha256": "1919de88d4939e766ca1584937710a5651e0ac70342658ee5e1da89fc5b592d0"
     },
     {
       "name": "data/economies/CYP.json",
       "bytes": 39378,
-      "sha256": "62eddbb9b1f6dba42c7ab04f1e39b3ddba120d38f0999e086d34e67e2bf5afd7"
+      "sha256": "f942f4c7121e0eef8a33f0850ac8c7b18aefca29fb94f06d06364b60f9d1fb94"
     },
     {
       "name": "data/economies/CZE.json",
       "bytes": 69395,
-      "sha256": "705a768d7ce79abeb7c29161991420f176b32ff912b53ee87195411278cc26df"
+      "sha256": "48cffc1e6e4def629abc7a52dc88042936d7c1eafe2914f869eff331a2d4c2c4"
     },
     {
       "name": "data/economies/DEU.json",
       "bytes": 52121,
-      "sha256": "3f1422849163e9d7c163856b542e8234fc728892c5deeb44c85786626d9255c5"
+      "sha256": "f2be96c764cf2f939074addcc8dd842123582216f96e171ebf93dc1b5a91f9ba"
     },
     {
       "name": "data/economies/DNK.json",
       "bytes": 77140,
-      "sha256": "e982931b6dd4defed6f5077b366cd108b1daa061906f59b42442f65107b498dc"
+      "sha256": "897111b7a64308bfb7c835a6bd1f3a4d0ad23ea83b74edf0dd65ca7c8b7a3708"
     },
     {
       "name": "data/economies/EA.json",
       "bytes": 29143,
-      "sha256": "3e885d36db2bbd82660713ce5072b0685e8363e1092d793833e4f6407b19e225"
+      "sha256": "a02cfaf0031b730529a172d42c3a646e0933f7a70bac6cfd21e7c07929e5d131"
     },
     {
       "name": "data/economies/EGY.json",
       "bytes": 9537,
-      "sha256": "cbba92a834b6b1cf5a3886d3e90669f0f4ebd3d23cd861bb1b258cdbcebcbd30"
+      "sha256": "9192a34f856434ec637109f74dc16d84e47685bc29abc25e6e8ad83920a23080"
     },
     {
       "name": "data/economies/ESP.json",
       "bytes": 54838,
-      "sha256": "8f5b359097a51246dc52e28fbfdd3fa648b885c09ee215ef718d0914b7c3279f"
+      "sha256": "eca6e1cec511366115201eb89768e0154084b86543f79dffcce945b7243ac303"
     },
     {
       "name": "data/economies/EST.json",
       "bytes": 48788,
-      "sha256": "d154655f8538e72be3223e05b50f8cdaca1c3f480f51b29f87bb18fa992c024b"
+      "sha256": "e2e6b45d9eeb4ef0f673754c1281c73078a9e580763988a2e7bbb53c64410ebf"
     },
     {
       "name": "data/economies/FIN.json",
       "bytes": 46350,
-      "sha256": "21f579d1336a3495519c40e573ddccc8f4c5bd243eae6761ad1b4423ce5b7064"
+      "sha256": "9cca04dbdeebc101c853a9a4bf1280e6954dd4c177afcaf409fae4bfcf7cd544"
     },
     {
       "name": "data/economies/FRA.json",
-      "bytes": 48525,
-      "sha256": "ae22d1515a58b8ddfc0deb0dc9f330e38fb55861b273d296f0afde0102b33597"
+      "bytes": 48518,
+      "sha256": "bbe3a150c455bb3a85ddd1a72b213b7fd69d5a8ecbfd7a46944655c348f6dec6"
     },
     {
       "name": "data/economies/GBR.json",
       "bytes": 117274,
-      "sha256": "ebba505fc6a7bcc6103662c0e2d7a248bffd8dae1fcafe2bd05eb506e499fc5b"
+      "sha256": "cc67f9997a368576c60125f2058c0c4e2b9a72a85f861cf936c74a1c6039e2a6"
     },
     {
       "name": "data/economies/GRC.json",
       "bytes": 52464,
-      "sha256": "6992df394dc3cfe293bb36228eba01189ee4cc2c4e60e860d2664691d48cac96"
+      "sha256": "cc20d6578bbcae9e0defd8c3165e5891bf0e29ab8ccd9aa77933eba54721500d"
     },
     {
       "name": "data/economies/HKG.json",
       "bytes": 24463,
-      "sha256": "64692dcebee5503544671ed96111f8f7345b0faeb308e625a82f5f9b80be45e0"
+      "sha256": "fb64da809d5724df188c500bfbb4358698ef23f1fc436cbf8148800890ee3d7d"
     },
     {
       "name": "data/economies/HRV.json",
       "bytes": 47069,
-      "sha256": "b7cd463caafd916606b0abc4d41e1733d858bdccea1982d6c8430fce9a75577d"
+      "sha256": "63edfc09e3c6f758ddb66d448d079dc797d4127beee7edb146acfeaaffa1376d"
     },
     {
       "name": "data/economies/HUN.json",
       "bytes": 73774,
-      "sha256": "82be252b233b2598d0042b9bbd37d601137012baee423f44774ff2303e497c30"
+      "sha256": "c8a413f2c4db3b66b950eb5ed6de44917321a4e705989ab052d7083afc4303b5"
     },
     {
       "name": "data/economies/IDN.json",
       "bytes": 18461,
-      "sha256": "17649c35ee2e5c8c19de9ea9daadc117ddf352f458cdab9f701f174cd624ac2b"
+      "sha256": "2185a17ce0b800de86dd18a774b4d7155ef16db62207d5ef1b45dcd06af34912"
     },
     {
       "name": "data/economies/IND.json",
       "bytes": 19709,
-      "sha256": "fb5b6f37b316ed93d3468a7d85dfe9dff7c89a6455ca33b9eb1fbd43d3e699ef"
+      "sha256": "c1c99e0443e4655dbe1a6cd4e15e09f41b16ad0bc0cbe401848b7e76678ea438"
     },
     {
       "name": "data/economies/IRL.json",
       "bytes": 54008,
-      "sha256": "763af042629ec71875a8a3c16be807db202832661bf8737dfa6c9df5c6acdb38"
+      "sha256": "f91d0251c2e7556237857bc53bf03444aa1b2ef90163f0efae0a438afddadae2"
     },
     {
       "name": "data/economies/IRN.json",
       "bytes": 8530,
-      "sha256": "ae7d7404dcbb3b40c052c46ad593660ac0b19e4ef9980a371e36d7e5037bb1d5"
+      "sha256": "d3b0a860776956b68e95971844427c5506f8f1f663dc58df469ac16a06956e10"
     },
     {
       "name": "data/economies/ISL.json",
-      "bytes": 56816,
-      "sha256": "9b7bee6f29ab4f8c31303f8c3a09ae605c0472a676e63bcc3dfaceab3088a194"
+      "bytes": 56849,
+      "sha256": "fa46abd1145e9b57c80fcd10f231c9e1db7b31a17c442d4cd2768ef55e046e5c"
     },
     {
       "name": "data/economies/ISR.json",
       "bytes": 31122,
-      "sha256": "3d535b98d847c41305c58f566d87b42787ebe97501025ad92d0b584342c9dd5d"
+      "sha256": "ae544c8bf3990a508bad5a584ec8267bfd20ad37d619b6f3f25a32cb8456789c"
     },
     {
       "name": "data/economies/ITA.json",
       "bytes": 52950,
-      "sha256": "f20dbb2fb1048f63729a0f4813e379738e48f123e8e595d388771342a19b760d"
+      "sha256": "2f2fc6d1c4ee89a21d400572080d003d35157756dc163ec12b2cacc4ecf9f7d4"
     },
     {
       "name": "data/economies/JPN.json",
-      "bytes": 40413,
-      "sha256": "deac1626ac032660579cea2c2538ddb155a5fb7d67a8c1155470f5d9bee90fad"
+      "bytes": 40410,
+      "sha256": "5411bdd60f3956b5d760c50f992064256700b2c3214acd52ab4f238598472212"
     },
     {
       "name": "data/economies/KOR.json",
       "bytes": 24461,
-      "sha256": "5cf32578f3029dcbf1d6e3df18d74970e9782813c94f0242e97f0c34c4aa7bfe"
+      "sha256": "fd1c42d0611dae72787a68c6876f1ff32f1fbaed962fc72b9c47d6a1f80caa34"
     },
     {
       "name": "data/economies/LIE.json",
       "bytes": 12850,
-      "sha256": "3e25c198c2252221ef4255ba577d00a6c611ad7594c1f392117d125d1b8574eb"
+      "sha256": "9d74a2f57870e02f6d8e83f4af4ea004662680b6f999d9f4014cc9bbf1f829d4"
     },
     {
       "name": "data/economies/LTU.json",
       "bytes": 41783,
-      "sha256": "e16a8a4ef37493b1cca1892c9c7d9857ad9a7e7219a3063f9a2eb9f5ff938bfb"
+      "sha256": "d606fc7a9973801331a1573fec25f59a8d24a6f1f30bbe375d72c1e2e8a9de10"
     },
     {
       "name": "data/economies/LUX.json",
       "bytes": 49057,
-      "sha256": "d703273d30466bd680108715e8095d271f8513e3ff21c1b53135ad99d62a237f"
+      "sha256": "24999c29f3f72cb2a1ba152b626906d0f0cd31c03edaaa5f921e2fe221eb0dac"
     },
     {
       "name": "data/economies/LVA.json",
       "bytes": 48227,
-      "sha256": "35fcc3f649648f868dbdf0c2bbb7719acf22e462be5cb6f47dbbe4680b925b5b"
+      "sha256": "f8592da40effc3e90eec54dcc508695fe2b5e598db94390134eb942b1168a555"
     },
     {
       "name": "data/economies/MEX.json",
-      "bytes": 35829,
-      "sha256": "ca13be5aeedad661f71985afcda97e20dce54c606bfc90a8b7bd3dd287c4ff08"
+      "bytes": 35800,
+      "sha256": "8623b5a06622b79cfd644135008089a8bba50bc487306fd1909ab8144937ab39"
     },
     {
       "name": "data/economies/MLT.json",
       "bytes": 40625,
-      "sha256": "c7c9ca9c7eda3d38c12594dbdb2082435fb30c53773518710eb7ec0231a32240"
+      "sha256": "723b7b90bcaee5f0667039a4e436235a172cdad87f55229de8272ec7dd175eba"
     },
     {
       "name": "data/economies/MYS.json",
       "bytes": 13561,
-      "sha256": "c9438364aed334f96a033489791efa69c3bb5c08f2b03c583f2bc513684041d8"
+      "sha256": "f4c2019edaeb94780c50a1beb931de1d20b84196f243a17e256c5ba3d6aaf03e"
     },
     {
       "name": "data/economies/NGA.json",
-      "bytes": 15161,
-      "sha256": "fa02a7c73539af8b7904c023467b17f71c84b6a190e47c1587965a27ead9c69b"
+      "bytes": 15210,
+      "sha256": "c2e7ea864c37b00e4e66678fe9ac603e31833a5a333d02c80086b2410cd023b5"
     },
     {
       "name": "data/economies/NLD.json",
       "bytes": 56413,
-      "sha256": "e9b22e5e2c1fe7fe194c0918cc18e6a662c9b0544d1fa4ea2ad69303fd45643d"
+      "sha256": "bbf32837617e5d5d241b68b293b60e982deecf37fe14afebda51238678b7e04a"
     },
     {
       "name": "data/economies/NOR.json",
       "bytes": 52177,
-      "sha256": "c6ab1444dfaecd93a799136fba45b456445de01600816b9e501d73d9ec2c41ad"
+      "sha256": "9581422f1a576ddfbc1c5d010d0fdb673f80a32f66fed8c88726f539b95e0002"
     },
     {
       "name": "data/economies/NZL.json",
-      "bytes": 19087,
-      "sha256": "9b158d58e3158ef462e2f0daa9f2f31db2a33489691a1f1d0196a57642ee2dd2"
+      "bytes": 19446,
+      "sha256": "9663caa88808904276b0adf0bbdf7c21193b361bce8725688c8648215494ec89"
     },
     {
       "name": "data/economies/PER.json",
-      "bytes": 16792,
-      "sha256": "ee1cbd30c92ed155a5a09a6a1a00644fbdff68859d351daac25b1cea4229c63b"
+      "bytes": 17612,
+      "sha256": "aa7815df9a4439b3c908cba57fdddf13dec0e9ce2c8f64a3b4a66f3434df2e56"
     },
     {
       "name": "data/economies/POL.json",
       "bytes": 59619,
-      "sha256": "041349b78c1dcdac3bb290710fcceee9bd05a8ce9df9f7a7868e05713ba20a0d"
+      "sha256": "b240c40d48c78447f08b705326b03a99657baf09e354ded89a3de61e3a6d327a"
     },
     {
       "name": "data/economies/PRT.json",
       "bytes": 53689,
-      "sha256": "aa1d9f1f0981f36e023817b071cd0bf3aff7c194565e212243d91377d0eca8c6"
+      "sha256": "391cec0cadea7dbd14951628c89fe9bc01bf36c76e2bd4a535ae716bf59585e9"
     },
     {
       "name": "data/economies/QAT.json",
       "bytes": 8546,
-      "sha256": "0923f67178f5691158cb71e30b6e1ea2e5a7f44dc0044ac3dd95aa1cd04ea1cd"
+      "sha256": "e80dfba40b66870063a58a763312891e3e48605c607f06f030b72a8ad158aa4c"
     },
     {
       "name": "data/economies/ROU.json",
       "bytes": 48019,
-      "sha256": "0bb1c96a58bf3ed76d0f14f2c89b57b75510b64810c1e79fb4c654c8c5ac9c0b"
+      "sha256": "62cb09a719a99c458109b5266bcb0fbfc2c5de786b934b133866c464f2b856c7"
     },
     {
       "name": "data/economies/RUS.json",
-      "bytes": 20691,
-      "sha256": "6d6cef4cdc7e9c5eace3ed07f4224b794dda631b9f52120807af53457441d14e"
+      "bytes": 20725,
+      "sha256": "9883d8e11b2b24dcd1d4fb309d9c0f9c8fd3fb616b47f0fea2635556f0936401"
     },
     {
       "name": "data/economies/SAU.json",
       "bytes": 16475,
-      "sha256": "69056d4a3c6753a1028fb5d2e14b4657da43876ee25889ff9c5073e8ea99be59"
+      "sha256": "77ee72f7bed3acb608f37013ac3df39fdf7f1d17b259cbd6e91697e052a38ac1"
     },
     {
       "name": "data/economies/SGP.json",
-      "bytes": 21160,
-      "sha256": "e5446ff4710f98c3647f6e586ab83b5a6d2cf79cfa69f9f62e45b2cfff27a184"
+      "bytes": 21226,
+      "sha256": "13e507c0f1ddb1a8a371c3fdebece93c2c3e1f9edbcc156dc90ec8a34354d2a2"
     },
     {
       "name": "data/economies/SVK.json",
       "bytes": 42295,
-      "sha256": "ee570844956f5d43aa9419aa7889638c402162eaea3040330f39612d68a32a05"
+      "sha256": "ec10eb02fb38b5c77bbd053828b369c50b80e4896f847c8bc2de3363e903c2cc"
     },
     {
       "name": "data/economies/SVN.json",
       "bytes": 40808,
-      "sha256": "e8319e4eecd05d6b5786debbf0633302536ad1f04327d6542d60c6cc931eb71b"
+      "sha256": "ee57a85fa581ea2a2f3c6762a2ebd4c26dc8c5542d66c78c453667ee68a39a18"
     },
     {
       "name": "data/economies/SWE.json",
       "bytes": 62038,
-      "sha256": "1744b94aeb9f612c9e9ddb605a73c022a8028b8850d31d49bbfbc5a06b00560a"
+      "sha256": "42506a41815f9588b6d538de8e23752c72e217e37f5062b4970985ac3f33d628"
     },
     {
       "name": "data/economies/THA.json",
       "bytes": 12537,
-      "sha256": "3c9a177e62942a917a26eccdc4f611a3b5a4b005614ebc991c7457dad7169a56"
+      "sha256": "4ddc9148c1b9dcba451772eeb6dfd0e8e7bc38c691f7bbbd070e8c9b1f585c1e"
     },
     {
       "name": "data/economies/TUR.json",
       "bytes": 22987,
-      "sha256": "21b7e6b24a14f9835d883d91ef2878231834410fcdb9647d1bb0cff4b8d8f738"
+      "sha256": "3dabce32457f96ff88139c4ee223108cfe27e66fb90bbce29a92afeda30a7864"
     },
     {
       "name": "data/economies/TWN.json",
-      "bytes": 17228,
-      "sha256": "8ac740b1c81e6c05a87b4eac85cbb29b572c30f9d808b5e2fe32dffbe7652b7b"
+      "bytes": 17768,
+      "sha256": "d22348acab4b2d0f083dc9ae94e48349624844f77a85a1000cb648243b0e1c87"
     },
     {
       "name": "data/economies/UKR.json",
       "bytes": 11300,
-      "sha256": "930cad8e33f0e10f61a39d29727b1159c1d309e6a91d6c85428f2c225102f199"
+      "sha256": "046428a746dd5f254bab1c1b7b541a24b4514c49e9165118a8ba4388ae648f23"
     },
     {
       "name": "data/economies/USA.json",
       "bytes": 41471,
-      "sha256": "c8a53a514e8d62fe452327e6e1a51f1119ee68bfac00fbf840c3d73ffb5a4b32"
+      "sha256": "c6d3f12388f240f9cf98a9e438de36363607b7202b03174ca334e81185589b17"
     },
     {
       "name": "data/economies/VNM.json",
-      "bytes": 8617,
-      "sha256": "11ad1aec9b881c82caca5d63626c8b51b6b5e2f685844711413d8bd5fd578ded"
+      "bytes": 8616,
+      "sha256": "6202b2286b60ae8c4f58a2450261ce63c2f3847769d347c2b9e06679c8a0ee91"
     },
     {
       "name": "data/economies/ZAF.json",
       "bytes": 15386,
-      "sha256": "31feffbbd8367cd8e5351ccf08aeb7588b64114b6c0b73d977e2a8b3071107aa"
+      "sha256": "20375f7090ebe90e48f3eee22e73aa89cec2c98f94821cbeb4ed30c6ba41c4e7"
     },
     {
       "name": "data/vintages/AGRI_EXPORTERS.json",
       "bytes": 6264,
-      "sha256": "5f4ba27a9a0aceae9958014fb75d4d6189050d397c64d9df4fe8513bee22ebfa"
+      "sha256": "b5cf647434b810ae07ef4b71251e1ef7eac038c476c0e7aa004b62b310ef5c97"
     },
     {
       "name": "data/vintages/ARE.json",
-      "bytes": 72363,
-      "sha256": "9aa5b3b21aa94a378b9d56bb022caf1e484b9922d67bb4d3c5ffa64fc9888707"
+      "bytes": 72627,
+      "sha256": "97a18c0bdb8ca13096215ad87fa04bafc87ad3adef840fbaf4d9377b20a01d5e"
     },
     {
       "name": "data/vintages/ARG.json",
       "bytes": 52466,
-      "sha256": "38c37fd96c09d893ebc86312d036c605166e6c887c8cbbe46ef9ecf1e3d764ba"
+      "sha256": "75d46d590feea49249e4034c3fc17731eb069779c111aebd9f0a109f6d57fdbf"
     },
     {
       "name": "data/vintages/AUS.json",
       "bytes": 89110,
-      "sha256": "19b36ae197cf9dfd82078ae26b2c713c062f5929df168806c645f6a0103edd81"
+      "sha256": "421f1d94fe75060f986583955c10170cdc7bd1c2edf20a8befe8c08c7f291d36"
     },
     {
       "name": "data/vintages/AUT.json",
       "bytes": 113288,
-      "sha256": "06a77ec65f2150efe8a8355082a401fa6ba81bcd7b2943eb3a18862637c20d23"
+      "sha256": "ae34baee893e0b75f35740a35a2c141e772cfb3c2557a63bb2b372d1120b701e"
     },
     {
       "name": "data/vintages/BEL.json",
       "bytes": 98808,
-      "sha256": "715a1e0e5071faa7177446915386b50c3bb923feef82f24a2d855d702f57ab48"
+      "sha256": "71643bbd4c82568b12e7aa31dffdc0b1aca4e34d2e58d8c2b3f7da147d37ea55"
     },
     {
       "name": "data/vintages/BGR.json",
       "bytes": 100966,
-      "sha256": "042cfd30a62035836e549b685525fb694b1e6f32fdecb1c6fa929e8bb0c063a9"
+      "sha256": "5cb48bd5f667a73898de40bbe1abecc955c3e7931193c61b0df45bbfe400b72d"
     },
     {
       "name": "data/vintages/BRA.json",
-      "bytes": 100043,
-      "sha256": "c613154d715b878f0c7c8835e5d26adc717558fc137d8ca00b5cdb31ec4eabf2"
+      "bytes": 100606,
+      "sha256": "c19c2623774def3bdf9fb44ad3dd1eb0af9034f7f50e68b2ea607ee47a53a529"
     },
     {
       "name": "data/vintages/CAN.json",
       "bytes": 111194,
-      "sha256": "77fb83c609636bae208168a386e0c2e5e879ad285af7fd78cb21c672037059ef"
+      "sha256": "c2fba81c2ed6788dd9be581597ad003a9a2b2825515af0d7ab47cd3871e3b252"
     },
     {
       "name": "data/vintages/CHE.json",
       "bytes": 145897,
-      "sha256": "51aa4b9c6c519d5d0cc0d0fbbe08c430fdaf48d5e6876489e65b500672dc3700"
+      "sha256": "1162bb9c65525eba5145ce6ec4f673961b61c1110ab265db92b44c690b7c5a2f"
     },
     {
       "name": "data/vintages/CHL.json",
       "bytes": 95437,
-      "sha256": "28ebb2fce6ec37a80f157e0dbc4af4583782ffa7076a032559f1d0a876149117"
+      "sha256": "7951793af026b397fcffe9348a855ac2f9ed9b7c8f35323323106ece57336a6f"
     },
     {
       "name": "data/vintages/CHN.json",
       "bytes": 74808,
-      "sha256": "4d5492741b203e78f694a66c5d0b20563f998870fe32621b1178721e6c16fa25"
+      "sha256": "f5cd8443ea9ded21b5e2021ea65795de204f9f1a23ae21202d49515e9a2a7244"
     },
     {
       "name": "data/vintages/COD.json",
       "bytes": 54997,
-      "sha256": "a35940637882de6dab63c871bf14b9b9167fc8f6ae888b985a5d65e151775837"
+      "sha256": "fdb69fdcfac07ab649366d9aadd7348936e54c90effa46dfd8fe4c031aac307c"
     },
     {
       "name": "data/vintages/COL.json",
       "bytes": 92037,
-      "sha256": "36f76ad983a90a0d1794d06df53b82c98645a3c760d285a7efbafb5dc31e3f5a"
+      "sha256": "1765e1a02da6019ebd7ee2df5a77c5693d2b876602d0ea1819d2153a2d0ecef0"
     },
     {
       "name": "data/vintages/CRI.json",
       "bytes": 32801,
-      "sha256": "5f5ac2563a851c39c6f20b27a97204d0fc24cfec768220faa5764561fa1e21f7"
+      "sha256": "57baa67b0a37fda62656d28523f3104ff50531f167d9dda31452c96885f844a5"
     },
     {
       "name": "data/vintages/CYP.json",
       "bytes": 85921,
-      "sha256": "3371660fe23ab05dd76b45b02133282e52921293ebf4a620e6cc7c05c3f3f122"
+      "sha256": "3c369fce839c5699ec60f7f1522299db2085f2831998e19ea571631959884e28"
     },
     {
       "name": "data/vintages/CZE.json",
       "bytes": 171848,
-      "sha256": "b4a845e9a25506a027c2f68f9fbb15b567024957765e2721d7997287f504e792"
+      "sha256": "909bc7db83002bda42070139df11611813b487d47fb1f6316de50e967742d01e"
     },
     {
       "name": "data/vintages/DEU.json",
       "bytes": 95660,
-      "sha256": "64d42a194df899272f801ce4758a27f3ee186692d3b5de1c99bb2defe973ee15"
+      "sha256": "c1c43be830b3033848f58822f79af7609bc92abd411131740a32c8cb08c71474"
     },
     {
       "name": "data/vintages/DNK.json",
       "bytes": 181319,
-      "sha256": "25e4be948a2d1da6c2f72de9f5acdd100a7a68f83b901e889c3767015fad1eb5"
+      "sha256": "6ed5db0378ce31466e68440f0abfdd21f1c548f8d24750f51339d60a288d1362"
     },
     {
       "name": "data/vintages/EA.json",
       "bytes": 170457,
-      "sha256": "9aa248fa223d01937b94720a64561b100ca0e797935a7e339375fcf1d04954ad"
+      "sha256": "8ea0045d7f2021c0dfcd20b8448c8cd968098f0d8f60e5bd32bb86d64c624270"
     },
     {
       "name": "data/vintages/EEA.json",
       "bytes": 32796,
-      "sha256": "47d608fa00e9c8e1ff671403109240c671ca67efc8045b6a8bd41d14810a3187"
+      "sha256": "b0fc29c028b3e475cf76d5c1b580fe26f0e9e06a437192c194de20b77ea4d18d"
     },
     {
       "name": "data/vintages/EFTA.json",
       "bytes": 32889,
-      "sha256": "bfdbcd88f722ac5bd76ae93c9647dbf1b48128c79439a0dc3772ab8ce936bceb"
+      "sha256": "17b9025dd1bc16b452c4c8d937c455b20157969e10aa9d6c800e600d6b7564fd"
     },
     {
       "name": "data/vintages/EGY.json",
       "bytes": 22317,
-      "sha256": "bc46eb9308ca6224c7da377a209f2e7b7623acc1ffb478c2fa34033a2876d175"
+      "sha256": "e41e82a45360223300e8233ebc20dfe7e1b6232b50fede785efe1bb68d134c06"
     },
     {
       "name": "data/vintages/EM_MANUFACTURING.json",
       "bytes": 620,
-      "sha256": "e61312b72ab08c84f00c6f23595fd77990757f30afcf636abb7d9719ce9798e2"
+      "sha256": "ad6134bd94e45d0346dcf2baa55c41319230d075ac98d10e7365ad9781edfe3e"
     },
     {
       "name": "data/vintages/ESP.json",
       "bytes": 105438,
-      "sha256": "49e4827587265b4d0aed9cc8a4813ce0d481663a4e486b295f4faa4003145758"
+      "sha256": "27b63e9bdf4a4eed71b680cd20a4946af03228a8f816b74791607d94d94d5d6d"
     },
     {
       "name": "data/vintages/EST.json",
       "bytes": 133284,
-      "sha256": "ac07378a329344f30c2413933e23062bf77c8dc9da743cd4e37cce71f67e5703"
+      "sha256": "a4b249a2915fbfeb23d3a7c85eb7193deb1852e0af9b165a90d6249687985239"
     },
     {
       "name": "data/vintages/EU.json",
       "bytes": 71877,
-      "sha256": "9324c066534a8908eec29df8fde25fca05400be91955c5d106b9fef61a47deec"
+      "sha256": "dd5c7a44c928f364bcd01db3ae60226c4c5f92cf85d2e8e8e71f00f0f078413f"
     },
     {
       "name": "data/vintages/EUROPE_EAST_WATCHED.json",
       "bytes": 17096,
-      "sha256": "a5134c23fbf8d34ccc1e1274449951cf62ba578ccb3546c1e16ea12ce2937d93"
+      "sha256": "544f48a60f1fab020e7d870f4e36ff798dc8321800689ca6b0279c24c2d7751b"
     },
     {
       "name": "data/vintages/EUROPE_NORTH_WATCHED.json",
       "bytes": 37271,
-      "sha256": "e590487d19757224548a01073f00ff97783ce3d4396043874ba756438faaf7a2"
+      "sha256": "da39f9b0fdb011b81d15f44c390d4e34bfcc9a6da6661336741e2c21cbc0722a"
     },
     {
       "name": "data/vintages/EUROPE_SOUTH_WATCHED.json",
       "bytes": 63936,
-      "sha256": "26b73bfd56e09fa140f65e2982f03301405fb202b3dfa3da4cb46581064f88ae"
+      "sha256": "fc03e33be5104686a3b1a879231c0212d3dbeb09b52bcd59b47cfe6545e0cada"
     },
     {
       "name": "data/vintages/EUROPE_WATCHED.json",
       "bytes": 16854,
-      "sha256": "a22290e9b36a59bcdee2d7fd27f90e51b810f595708ef3d86af68403cbdb39b3"
+      "sha256": "25e0f912f9a1874a122ac9781700b286e76868486285b4a8459ad008a6106e5c"
     },
     {
       "name": "data/vintages/EUROPE_WEST_WATCHED.json",
       "bytes": 34284,
-      "sha256": "cd89012a6918eae3df482df665e86a038e396a5cd818fbcbc26213d6e30e6239"
+      "sha256": "681c6d57f1757567f2ccc5a9e82b9121e7a3418b8c15265372e4daca4b268467"
     },
     {
       "name": "data/vintages/EU_NON_EA.json",
       "bytes": 62644,
-      "sha256": "5a1fccafcdfcc7e6c5b9a3fd36d099c6155265720ce2c8fd13be5fb6698290ec"
+      "sha256": "22f9880393dcdfb31e6ed533d7929cbb537780f2bf943928a95f606dc1996f2f"
     },
     {
       "name": "data/vintages/FIN.json",
       "bytes": 100744,
-      "sha256": "c6eeee1582a91dcf81b0d608cd8b1e32e2788fa66fa5641960259c316f86c9ad"
+      "sha256": "e029550b2631e9a694e31dc743b671d1ec980bd909afcdaf53797cb428becc11"
     },
     {
       "name": "data/vintages/FRA.json",
-      "bytes": 120911,
-      "sha256": "655745ba3bd8cacf4bbf2ccdc100acceb437b183efb9987bff27713aee889849"
+      "bytes": 121441,
+      "sha256": "21e4fd0f83b121065273aee8fc6e3fb273522b626f470f3c9d4568becd09739f"
     },
     {
       "name": "data/vintages/G7_COUNTRIES.json",
       "bytes": 35355,
-      "sha256": "59e0f02ac589ba4cd9b34f078c42d5f7fca2f4376824706eae30f054ab48762d"
+      "sha256": "a8c341bed0457937db69dc59b1e76e06678132a999535641af7a5f399ffd5674"
     },
     {
       "name": "data/vintages/GBR.json",
       "bytes": 247000,
-      "sha256": "7836d08d1ae8a9ce86ed069a33025797090d60ae315d370f66dfc60d05a440d4"
+      "sha256": "43b07413d8ea6b89ddf0ab765af4ce219c738de122fbceba9728ab7accb101ec"
     },
     {
       "name": "data/vintages/GRC.json",
       "bytes": 103517,
-      "sha256": "677d703e063021301fd8d61f3a2658e86798ad21358c3854179f0826c74a4358"
+      "sha256": "817367cec76e3d3ce974d47ca72528f0b54da17cef2461b539cfd955a8119c22"
     },
     {
       "name": "data/vintages/HKG.json",
       "bytes": 132274,
-      "sha256": "3d0996138d30933af5216d654602dd83ac0857a6f662e968ffad1f909b2b49fd"
+      "sha256": "f81a98983c6f8fc8d1cde98897a5af328cd71d156c186deb5a0aa2c76faa8d16"
     },
     {
       "name": "data/vintages/HRV.json",
       "bytes": 98378,
-      "sha256": "28ed449e7f4884e6b1cc29e1c2909214c9f527ace05eed6daa21ea8cb7abf780"
+      "sha256": "f582ac4277d8663f2e8eaf20f6fed7b816e0f30ff679d69752c1fd1782df329c"
     },
     {
       "name": "data/vintages/HUN.json",
       "bytes": 179166,
-      "sha256": "04a8ac1eaaf3d0cd387e6e2f1061ca8a74a464ac022400c44ceb700773d820c2"
+      "sha256": "2c6ae69ddf89797893893cac6ba8d2a8afdee561d74f02839af6066434de8af9"
     },
     {
       "name": "data/vintages/IDN.json",
       "bytes": 64442,
-      "sha256": "35840b2a51ecb1b03f75d4d593e695628fafb16a8ade949e096d784e2555c50f"
+      "sha256": "e51dcdb1b464296b4e8ca71c3b353ffd42ca748b0e5849019a1675596c0f6cdf"
     },
     {
       "name": "data/vintages/IND.json",
       "bytes": 82098,
-      "sha256": "9acac22431d54c6414bd4e6d31f877203bd3bdd787c683deee9cd16b995e904d"
+      "sha256": "6bd358a13ea491fa6e66ba30dba89e69555999414170eef9ddde13ac713d99c7"
     },
     {
       "name": "data/vintages/IRL.json",
       "bytes": 114598,
-      "sha256": "84babbf00e3167fd87ab3b84908818ed3443582973a03977fb15a3db62cbb668"
+      "sha256": "9abe6b5e2ee4afa0b35e38ea3990b293cae0f92d6b4115a5b90b1831dfcff9de"
     },
     {
       "name": "data/vintages/IRN.json",
-      "bytes": 39658,
-      "sha256": "0b7e1fb2d23eaf1cad640881b8668e8697c8f6dea57755c39c5367cc8cf36e85"
+      "bytes": 39935,
+      "sha256": "83139b7fe12fa0d611d9c13a6e7bab4cf953a22accf43def996d17f1d73b36a2"
     },
     {
       "name": "data/vintages/ISL.json",
-      "bytes": 231600,
-      "sha256": "35dbb16904dd2b7f02549f6ba66b9979a33f48b9c545a13de502838bbfe27d12"
+      "bytes": 232492,
+      "sha256": "8082ab5c8ac804c72bf10f23407bb35915cda64457ffe0d06fe5983609ebc970"
     },
     {
       "name": "data/vintages/ISR.json",
       "bytes": 136647,
-      "sha256": "b436e614f0047e1febae59fee5f3057f7d395eb7e7faedc19fe4fb05ca2ecf45"
+      "sha256": "d9fd51c9b8f16214c0deb4d3ae9bd9f4bb12685f521f671eedab3765397d2aa0"
     },
     {
       "name": "data/vintages/ITA.json",
       "bytes": 109294,
-      "sha256": "bca8b60e3ea1171dab9854ef042316580025a5499514e203c257368a64fd916e"
+      "sha256": "197bb80a0e2aad67482461e4cd5dd2c068334e6d9622449bc1d8b640a4ef2a8c"
     },
     {
       "name": "data/vintages/JPN.json",
-      "bytes": 126465,
-      "sha256": "950a15990b942e9ee5c29d2bd840600704bb885e00c450a9f767809e9906e0c1"
+      "bytes": 127047,
+      "sha256": "7af9fbc45c7a8ca27046d97840c5ccf1a070470e2b521a63c95bdeb8281be48b"
     },
     {
       "name": "data/vintages/KOR.json",
       "bytes": 101485,
-      "sha256": "f17bb833ef5c3fc1ae69ab989a2a2bb0c5db3c820b0e72cc21b5fe68790628c8"
+      "sha256": "8bb13f23934f48cf24d534666d6502d8804a1b75c9a3b2e30459ab2b3565fe38"
     },
     {
       "name": "data/vintages/LIE.json",
       "bytes": 27930,
-      "sha256": "81c4baefe4434c47434482cba3b8cf565b12d02fbb07d0708ea445704544662a"
+      "sha256": "f732beb71be417965f63edd87c15ec069650246237b58305a462262f07e37bef"
     },
     {
       "name": "data/vintages/LTU.json",
       "bytes": 91647,
-      "sha256": "1e99f1a4ed8e9356a390fc59b51f06ff1cacafc4764e1fb5e496d3ce8eb36fa1"
+      "sha256": "96352ceb2a8bf66c710a3520cf3f25ac958e0ffda7a4b9e15d569f1f2bc578e2"
     },
     {
       "name": "data/vintages/LUX.json",
       "bytes": 105292,
-      "sha256": "d5d7d53680eb1efa3c44fca93769f020c686a8f632a65400390ff9bc05bc6428"
+      "sha256": "838f2f8b472e454f0ce7fa0e1e33f5391f2a6ea7a7814f794fc1d04b611b9b1d"
     },
     {
       "name": "data/vintages/LVA.json",
       "bytes": 97997,
-      "sha256": "750158738ed2ad7cb3908965b93255c9d2506941615bd427fabe16e33f7d90ec"
+      "sha256": "3ba256b4deaf2faf3754d5bebe4046567161f755a271e89245b6b26230494026"
     },
     {
       "name": "data/vintages/MEX.json",
       "bytes": 106392,
-      "sha256": "a923866ee7a7c34a8b04bda0b6f563600f66db54dca4c7e5a80d6319f12068c7"
+      "sha256": "10be497d249a3743635cb2c93fd3767c1601faf0b80907b425e744feded41f08"
     },
     {
       "name": "data/vintages/MLT.json",
       "bytes": 74727,
-      "sha256": "0c4aadb420ac84214e9970dbed3b746fa0462f8de34551b1ac872c2c5e169874"
+      "sha256": "6790c033fc4f2383869d0dcb62ef2aa18f2973ad273eccc427d9c5d019a1add9"
     },
     {
       "name": "data/vintages/MYS.json",
       "bytes": 57684,
-      "sha256": "5743f4c6190db66c341b98a3fb18448b3adf153c364bd4733223f30e46abee38"
+      "sha256": "143d988d7e5719ff3d87d8494d109d259791a58e9ca8a3a7390b49112f909d89"
     },
     {
       "name": "data/vintages/NGA.json",
-      "bytes": 50807,
-      "sha256": "23782e6c5940befeb5514dc8c8d4abacffe845d88dc96839969d1ded58fbcb53"
+      "bytes": 51047,
+      "sha256": "41e996ad88061f341e4a3cd3b8cdd76ed7e5d0b87bdebe1b95c89b428f410595"
     },
     {
       "name": "data/vintages/NLD.json",
       "bytes": 109994,
-      "sha256": "06717e1e0d4783c1b67cba0b61ccbbf21808ca4fd95c77f043d8599f2d603fb4"
+      "sha256": "ba9241b68e7b9a63abbb8614e0937d68055b7ffe578ea12fc5d970deb1974092"
     },
     {
       "name": "data/vintages/NOR.json",
       "bytes": 206208,
-      "sha256": "949587208bb93b8afd23e04fc4ceeea0ae6d0169a2f56467aa736d47e080917e"
+      "sha256": "1ba8ac5dd084a2d587ed24bbe1ba32a0ea8049995f32e9988d42ca3505fe724a"
     },
     {
       "name": "data/vintages/NZL.json",
-      "bytes": 89699,
-      "sha256": "23aa7300fe3226b80fab4167db76b73544ac15c6d165af10e067845f1a8c1c54"
+      "bytes": 90258,
+      "sha256": "17a8a3da8c4fff4e268a23cc8d75fba10090172ecf5f194490a5d394d93f7163"
     },
     {
       "name": "data/vintages/OECD.json",
       "bytes": 2008,
-      "sha256": "20ddf332e3a124e5ae0c932afc23f8ee6916052edfe18e517a321785e25130bc"
+      "sha256": "cc55a2abf7fe305a65a68afbb34ac9980fd6eb6baf8a6da97f894497d6f16f8c"
     },
     {
       "name": "data/vintages/OECD_AMERICAS.json",
-      "bytes": 7130,
-      "sha256": "ce5d77598ac294f8e1445c9341422c80dc47d1f7afd38913ea57558c2ba12cbc"
+      "bytes": 6748,
+      "sha256": "1deab0aacb9c4ad39f6f0615b052a6b8229c286b305a2b874f9e47b3b738a5bc"
     },
     {
       "name": "data/vintages/OECD_ASIA_OCEANIA.json",
       "bytes": 2086,
-      "sha256": "711599745c8714fbaee7bbba06a36ba9f8e60fe80c38dad57be7447646e845b7"
+      "sha256": "2a6fdb6340f76d2c1d1b8c3cd90c1d78c1a90997a90c12a1e3e1ca28335dc763"
     },
     {
       "name": "data/vintages/OECD_EU.json",
       "bytes": 61963,
-      "sha256": "e6c12b61b7d114f22e15fa4451bab52d5e8f53f63c172a8d0bf92edf8e19c984"
+      "sha256": "766fdd4aea5626aecf1cc481910d5ee5eff61d48132a9e46bd54dd40f12ff5e8"
     },
     {
       "name": "data/vintages/OECD_EUROPE.json",
       "bytes": 35625,
-      "sha256": "3b02e439b9564e62faa0713657376fd7c6fd793da185953b5c16ffe5962fc307"
+      "sha256": "54001e72450975edf2ef8c1d933a94214aba8c5e99ac0f0305b848457078cf57"
     },
     {
       "name": "data/vintages/PER.json",
-      "bytes": 116299,
-      "sha256": "8454a2a17d90bee44a0f766e954602e66a3b3d3d4c1e95eb8559c800cffa5f7a"
+      "bytes": 116829,
+      "sha256": "bf6946876838012663fb0d12b1358d4f206bbb61c72027b3e28969f52f9d3d87"
     },
     {
       "name": "data/vintages/POL.json",
       "bytes": 147093,
-      "sha256": "7a4e6cb92b0028c3d059a954c9d02e2eea09f933edfeca0a6c46e3a5baf3e3e2"
+      "sha256": "2c912e93354353bcb254c74e063e2165ea1246d4dadba482ba7fb409cc8651e7"
     },
     {
       "name": "data/vintages/PRT.json",
       "bytes": 105322,
-      "sha256": "90a1e1beba2de8dd5a7b8d8655f395dca782c87fd89c710a9cd61f845fdfb701"
+      "sha256": "0d33b2beaf5e5d68128aeca7fad6bf55a187682336a942767d855a41279ab98f"
     },
     {
       "name": "data/vintages/QAT.json",
       "bytes": 23188,
-      "sha256": "1767e278b257e4b3f87de57cd9cb36f46a4896944fe95d2288c5a74bcf2d92a0"
+      "sha256": "e649ee7bda5c4b0b506017200c2c80f095b70051db5157dccdf0bac913db7dcb"
     },
     {
       "name": "data/vintages/ROU.json",
       "bytes": 134285,
-      "sha256": "1508f1d0350778eae8fc440e20d1fc00dc23d60aefe7672f8c4d8686cc3264ff"
+      "sha256": "1b4712a160da9561acd6457a3ae203689be3ad0d4d76348b3d84e2e5f60fc355"
     },
     {
       "name": "data/vintages/RUS.json",
-      "bytes": 102190,
-      "sha256": "03f7a0e34f2a6c0b1bac2231cfeae9bb23cf3deb1b943a578da1e86aa76027b0"
+      "bytes": 102451,
+      "sha256": "812f856b9f602e412856ef7be085816a7e90518b4959b3aaab3d44caf05c345a"
     },
     {
       "name": "data/vintages/SAU.json",
       "bytes": 75030,
-      "sha256": "0dd293398e0c30e2500d2b98506c10ea47f762bd1ee5371eec5d97b5dad0d2a7"
+      "sha256": "f7d81bc57ce8227ba6f069368cb6a6039d40ec3eb3fab316a890dea5561c6b3f"
     },
     {
       "name": "data/vintages/SGP.json",
-      "bytes": 146247,
-      "sha256": "9e5827b1a8ff27a65af6cc0b81b7777998d39f37111502b23f90f000291d9f9a"
+      "bytes": 146831,
+      "sha256": "106629154aa44e9af129342dd87766239c98b540e405b90d640b2d19d84053b2"
     },
     {
       "name": "data/vintages/SVK.json",
       "bytes": 90189,
-      "sha256": "0369387cf164715002555129d4039f6f446706d0d7a59efcba8fbc7e366aa3c5"
+      "sha256": "cb079ddfbb735d278585b723657994c21b084e39619d253faec437bc4832299d"
     },
     {
       "name": "data/vintages/SVN.json",
       "bytes": 93789,
-      "sha256": "71d8b0eb6034778140e68032d8327262f666ca442f00a22d34759b738068a47c"
+      "sha256": "c47b51c1b50b0c2c63c8c9fa1d2eec4e1ed02a6b6efbd3f0ca772aaaccd62bcf"
     },
     {
       "name": "data/vintages/SWE.json",
       "bytes": 152296,
-      "sha256": "4b063985d10deb8665e3d2eb40bc1b3f1e97b45787f1bd91397c8bcd0205063b"
+      "sha256": "9603f677f661e7ace8053cfb2f9505230b1bafc9fa05f99e3c02595ec6b081de"
     },
     {
       "name": "data/vintages/THA.json",
       "bytes": 42177,
-      "sha256": "76be1f77d41c5692ef204c308b6629870cfae666731dee63c841990eec395123"
+      "sha256": "8af71568866a790f2df866eeff4526c3d31d6179be5fb01822158007cf07fa50"
     },
     {
       "name": "data/vintages/TUR.json",
       "bytes": 75960,
-      "sha256": "546b6a371346e2413de0482b79358e82f0d7cfe3eb63bc0d4a9c7cd149d91ff5"
+      "sha256": "47929fa135e3a18f3a436641e148500e594db5b4aa1e299e0c0344074607cba4"
     },
     {
       "name": "data/vintages/TWN.json",
-      "bytes": 123582,
-      "sha256": "3e4505c9bac0828832b6e3a7f7e9f97151c87ea02f7ae171b18e75e5401cf87d"
+      "bytes": 124482,
+      "sha256": "d6edf4badf30e6b3b46f67aee01435719a3cc3986e9a80b1fd5c8b2797437491"
     },
     {
       "name": "data/vintages/UKR.json",
       "bytes": 49355,
-      "sha256": "bf06815664d1f9dfefa4b6a01f2e486f2f143b7642d85095e65126f39102e282"
+      "sha256": "14102b49cad7d053e72a82a3ea8152d4f3738fda02724377e1594ff4ae2c0ac7"
     },
     {
       "name": "data/vintages/USA.json",
       "bytes": 104827,
-      "sha256": "36e0bd2b64484b5a9755c7f0d97d08096fd20b16a5cf18a2a6b8ff914110e1be"
+      "sha256": "b3a474b6408b77f3adecd87fdbfb3d4fe4037a03b1565d46ffaafccbba15fd6a"
     },
     {
       "name": "data/vintages/VNM.json",
-      "bytes": 30897,
-      "sha256": "dbeb2a80d35482be9ef046e9836ca3267e93d384c3ad9cd1ccd5aff46439dfd9"
+      "bytes": 32281,
+      "sha256": "7871c7cd49d03fd1c0abbefd9939f13dc26d42c7d54bfdb7ae1e6ce047858a21"
     },
     {
       "name": "data/vintages/ZAF.json",
       "bytes": 67482,
-      "sha256": "1dde8356bea0decb328af24d1e6b246ebc3ff375d89de7808a88b6b8e21b6636"
+      "sha256": "6911162bba3f9f6a7b6d162eb9afb5a805515d48bc92738cb9716df71e2992b4"
     },
     {
       "name": "favicon.svg",
@@ -945,18 +945,18 @@
     },
     {
       "name": "research/release-points.json",
-      "bytes": 1810685,
-      "sha256": "668684dace7c3f91051cfa031de96e92c45edae022709eb51c663c4e92bc4a5b"
+      "bytes": 1823184,
+      "sha256": "8e379210f6e32f4eaa7c2a0f0b768c37739a646222d8d1f6c0c71e49e7b45056"
     },
     {
       "name": "research/snapshot-manifest.json",
       "bytes": 9923,
-      "sha256": "21a50f98f0a301054a389ed05489540a977738ca00da30164005d7677c43fe88"
+      "sha256": "1c380f9fa38bf07d30a46a44c4498c47da463969eb87a46ef03cf9d95073efbb"
     },
     {
       "name": "research/snapshot.js",
-      "bytes": 2210602,
-      "sha256": "5ab931f877dc927fca5c39a1fda9af66df42ebb9e2167f409065449097912cd9"
+      "bytes": 2217249,
+      "sha256": "124e952e235a925d1fe5665d7da64ad75c0e825cdf08dfefe227b93302a0757d"
     },
     {
       "name": "research/styles.css",
@@ -964,7 +964,7 @@
       "sha256": "d2d19fbd4feaedf3876c255785b382b806280f5b0cc8825686889c84c3fb151e"
     }
   ],
-  "total_bytes": 20241716,
+  "total_bytes": 20291153,
   "delivery": "static_relative_paths",
   "analytics": false,
   "pages": [
@@ -974,7 +974,7 @@
       "data": [
         "research/snapshot.js"
       ],
-      "data_bytes": 2210602
+      "data_bytes": 2217249
     }
   ]
 }
